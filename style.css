@@ -1,0 +1,234 @@
+.iphone {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 393px;
+  min-height: 852px;
+  position: relative;
+}
+
+.iphone .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 393px;
+  height: 852px;
+}
+
+.iphone .text-wrapper {
+  position: absolute;
+  top: 245px;
+  left: 0;
+  width: 393px;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 40px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.iphone .div {
+  position: absolute;
+  top: 410px;
+  left: 57px;
+  width: 290px;
+  height: 83px;
+  background-color: var(--color-icon-default-default);
+  border-radius: 20px;
+  border: 1px solid;
+  border-color: #000000;
+}
+
+.iphone .rectangle-2 {
+  position: absolute;
+  top: 538px;
+  left: 57px;
+  width: 290px;
+  height: 83px;
+  background-color: var(--color-icon-default-default);
+  border-radius: 20px;
+  border: 1px solid;
+  border-color: #000000;
+}
+
+.iphone .text-wrapper-2 {
+  position: absolute;
+  top: 428px;
+  left: 68px;
+  width: 268px;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 40px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.iphone .text-wrapper-3 {
+  position: absolute;
+  top: 556px;
+  left: 63px;
+  width: 268px;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 40px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.iphone .sec-header {
+  position: absolute;
+  top: 105px;
+  left: 0;
+  width: 393px;
+  height: 86px;
+  aspect-ratio: 4.97;
+  object-fit: cover;
+}
+.iphone {
+  position: relative;
+  width: 100%;
+  min-width: 393px;
+  min-height: 852px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.iphone .rectangle {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 393px;
+  height: 852px;
+  pointer-events: none;
+}
+
+.iphone .site-header {
+  position: absolute;
+  top: 105px;
+  left: 0;
+  z-index: 1;
+  width: 393px;
+  height: 86px;
+}
+
+.iphone .sec-header {
+  display: block;
+  width: 393px;
+  height: 86px;
+  aspect-ratio: 4.97;
+  object-fit: cover;
+}
+
+.iphone .event-registration {
+  position: relative;
+  z-index: 1;
+  min-height: 852px;
+}
+
+.iphone .text-wrapper {
+  position: absolute;
+  top: 245px;
+  left: 0;
+  width: 393px;
+  margin: 0;
+  color: #ffffff;
+  font-family: "Irish Grover-Regular", Helvetica, sans-serif;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+.iphone .registration-actions {
+  margin: 0;
+  padding: 0;
+}
+
+.iphone .div,
+.iphone .rectangle-2 {
+  position: absolute;
+  left: 57px;
+  width: 290px;
+  height: 83px;
+  padding: 0;
+  border: 1px solid #000000;
+  border-radius: 20px;
+  color: #ffffff;
+  background-color: var(--color-icon-default-default);
+  font-family: "Irish Grover-Regular", Helvetica, sans-serif;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.iphone .div {
+  top: 410px;
+}
+
+.iphone .rectangle-2 {
+  top: 538px;
+}
+
+.iphone .text-wrapper-2,
+.iphone .text-wrapper-3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iphone .text-wrapper-2 {
+  top: 410px;
+}
+
+.iphone .text-wrapper-3 {
+  top: 538px;
+}
+
+.iphone .div:hover,
+.iphone .rectangle-2:hover {
+  background-color: var(--color-primitives-gray-900);
+}
+
+.iphone .div:focus-visible,
+.iphone .rectangle-2:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.iphone .div:active,
+.iphone .rectangle-2:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 392px) {
+  .iphone {
+    min-width: 0;
+  }
+
+  .iphone .rectangle,
+  .iphone .site-header,
+  .iphone .sec-header,
+  .iphone .text-wrapper {
+    width: 100%;
+  }
+
+  .iphone .div,
+  .iphone .rectangle-2 {
+    left: 14.5%;
+    width: 71%;
+  }
+}
